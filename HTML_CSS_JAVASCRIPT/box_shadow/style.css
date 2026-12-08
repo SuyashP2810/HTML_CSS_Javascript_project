@@ -1,0 +1,25 @@
+.o{
+    height:500px;
+    width:500px;
+    background-color:skyblue;
+    border:2px solid black;
+    border-radius:2px;
+     display: flex;
+    justify-content:center;
+    align-items: center;
+    box-sizing:border-box;
+    box-shadow: 20px 20px 5px red;
+}
+
+.w{
+    height: 100vh;
+    width:100vw;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+
+p{
+    margin:10px;
+}

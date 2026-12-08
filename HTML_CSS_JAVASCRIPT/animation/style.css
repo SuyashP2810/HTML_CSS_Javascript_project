@@ -1,0 +1,30 @@
+#q{
+    height:100px;
+    width:300px;
+    border:2px solid black;
+    border-radius:20px;
+    background-color:bisque;
+    margin:10px;
+    position:relative;
+    box-sizing: border-box;
+    animation-name:m;
+    animation-duration:5s;
+    animation-direction: alternate;
+    animation-delay:2s;
+    animation-fill-mode:forwards;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+}
+
+@keyframes m{
+    from{
+      top:0;
+      left:0;
+    }
+    to{
+    top:0;
+    left:1200px;
+    }
+}
+
+

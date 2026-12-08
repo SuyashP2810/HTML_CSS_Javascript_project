@@ -1,0 +1,194 @@
+inline highest property
+external
+internal 
+
+background-color:
+
+id:- #
+class:- .
+
+font-style:-
+font-size:-
+font-family:
+font-weight:-
+lie-height:_ 
+
+box model:-
+
+border-width:-2px
+border-style:-solid
+border-color:-black;
+border:-1px solid black;
+border-top-left-radius:-
+border-radius:-2px (rounded)
+
+
+padding is basically gap bet border and content
+margin is border and screen
+box-sizing:-border-box; due to padding  or next it does not change for block element like <p> for side of element does not change while padding
+display:block this is for inline elemet like  and follow all properties of block element 
+display:inline
+display:inline-block
+
+position:-
+
+default position is static
+position:relative;
+top,left,right,bottom:100px in relativ eis base on div
+
+position:absolute
+top.left,right base on nearest neighbour 
+first div la relative mag img la absolute
+
+position:fixed; //whole window 
+
+position:sticky; //only for that div
+top:100px;
+
+static,fixed,sticky,relative:-jaga rikami,absolute:-jaga jate
+
+unit 
+px 
+%
+vh - 
+vw
+10 px 
+em 10 -100px
+defalut 16 
+rem 10 - 160 px
+
+
+suppose i want a imag at left side and at right side text is present 
+
+img{
+    float:left;
+}
+
+eka khali ek
+je img khali pahije tyt 
+clear:right;
+
+overflow:hidden,scroll,auto 
+in auto onlu vertically scrollbar 
+in scroll both scroll bar
+
+
+display:flex; 
+flex-direction:row;
+row-reverse,column,column-reverse;
+
+flex-wrap:wrap;
+
+display:flex;
+justify-content:center; // horizontal:-adv madhe main-axis;
+
+justify-content:space-between //last and first no gap;
+justify-content:space-in;
+justify-content-space-around; //left right equal
+justify-content:space-even; //all equal
+
+align-items:-start,end,center;  cross axis '
+
+for small screen:-
+
+
+flex-wrap:wrap; //for small screen;
+align-content:start; //gap bet 2 column
+align-self:-start end
+
+
+flex-items:-
+order-5000;
+order-1;
+
+flex-shrink:4 //to reduce column usjng 4 x
+
+flex-grow:5 //to take remaing spacre
+
+
+//box shawom and 
+box-shadow:- 
++ right
+- left
+
+box-shadow:-10px 18px  5px  5 pxblack
+            x   y   blar  spread  color
+
+            inset
+
+to crate a global variable
+--primary-color:green
+
+var(--primary-color)
+
+
+animation//=
+
+animation-name:rightMovene
+animation-delay:2s;
+animation-iteration-count:2;
+animation-duration:5s;
+animation-timing-function-ease ease-in linear
+animation-direction:alternate ,reverse,alternate-reverse;
+animation-fill-mode:forward,backward .//after a animation
+
+@keyframes rightMovene{
+    from{
+      top:0;
+      left:0;
+    }
+    to{
+      top:0;
+      left:2100px;
+    }
+}
+
+
+position:relative / at time of nimation beacause we need top and left and right
+animation-name:l;
+animation-duration:
+animation-delay:
+animation-direction:-
+animation-iteration-timing:5s;
+@keyframes l{
+    from{
+
+    }
+    to{
+
+    }
+}
+
+
+//transition:-
+
+transition-property:width/all;
+transition-timing-fucntion:linear
+transition-duration:5s;
+tanstion-delay:2s;  
+
+
+//
+transform:scale(2);
+transform:skew(20deg);
+transform:rotate(45deg);
+
+
+//grid
+
+display:grid;
+grid-template-rows:
+grid-template-columns: 1fr 1fr 1fr;
+column-gap:10px;
+row-gap:10px;
+
+grid-column-start:
+grid-column-end:
+grid-row-start:
+grid-row-start:
+
+
+and javascript:
+text.style.display="none";
+text.style.display="block
+innerText"

@@ -1,0 +1,42 @@
+.c{
+    height: 300px;
+    width:300px;
+    border:2px solid black;
+    margin-top:10px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+#a{
+    background-color:burlywood;
+}
+
+#b{
+    background-color:aqua;
+}
+
+#d{
+    background-color: aquamarine;
+    height:40px;
+    width:40px;
+    flex-grow:5;
+}
+
+#e{
+    background-color:sienna;
+    
+}
+
+#w{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+    flex-wrap:wrap-reverse;  
+    align-content: center;
+}
+
+
+

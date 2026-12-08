@@ -1,0 +1,17 @@
+div{
+    height:50px;
+}
+
+.q{
+    height:100vh;
+    width:100vw;
+    display:flex;
+     gap:20px;
+    justify-content:center;
+    align-items:center;
+
+}
+
+#submit{
+    cursor:pointer;
+}

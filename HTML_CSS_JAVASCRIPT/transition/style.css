@@ -1,0 +1,22 @@
+.b{
+    height:100px;
+    width:100px;
+    border:5px solid black;
+    background-color: aqua;
+    transition-property:all;
+    transition-timing-function: linear;
+    transition-duration: 5s;
+}
+.b:hover{
+    width:1200px;
+    background-color:green;
+    transform:rotate(45deg);
+}
+
+.w{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
