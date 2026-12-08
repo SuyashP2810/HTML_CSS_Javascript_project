@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hotel Management System</h1>
+
+   
+    <div class="form-box">
+        <h2>Book a Room</h2>
+
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Customer Name">
+
+        <label>Phone:</label>
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <label>Room Type:</label>
+        <select id="roomType">
+            <option value="Single">Single Room</option>
+            <option value="Double">Double Room</option>
+            <option value="Deluxe">Deluxe Room</option>
+        </select>
+
+        <label>Check-in Date:</label>
+        <input type="date" id="checkin">
+
+        <label>Check-out Date:</label>
+        <input type="date" id="checkout">
+
+        <button onclick="addBooking()">Add Booking</button>
+    </div>
+
+ 
+    <h2>Booking Records</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Room Type</th>
+            <th>Check-in</th>
+            <th>Check-out</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="bookingTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
